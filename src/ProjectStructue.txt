@@ -1,0 +1,35 @@
+Pages
+
+     => component which we going to access with route
+
+Core:-which  doesn't  directly related to dom
+    =>Service
+    =>Classes /interfaces
+    =>constant
+    =>enums
+    =>helper functions
+    =>guards
+    =>interceptors
+
+
+shared:-which are connected to dom
+     =>Directive
+     =>reusable component
+     =>pipe
+     
+ecommerce=>
+       createProduct |Product Images|reviews|Productlist
+       customer || Open customer
+       Cart List
+       Order List || open Order
+
+
+//Every Environment has different api  url like
+  //Prod-https://prod.freeprojectapi.com/api
+  //qa-https://aq.freeprojectapi.com/api
+  //sit-https://sit.freeprojectapi.com/api
+  //dev-https://dev.freeprojectapi.com/api
+
+
+
+
